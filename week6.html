@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIS201 - Personal Webpage & Live Exchange Rates</title>
+    <link rel="stylesheet" href="week6.css">
+</head>
+<body>
+    <header>
+        <h1>My Personal Webpage</h1>
+    </header>
+
+    <form>
+        <input type="number" id="post-id" placeholder="Enter Post ID (1-100)">
+        <button id="load-btn">Load Post</button>
+        <h2 id="post-title"></h2>
+        <p id="post-body"></p>
+    </form>
+
+    <form id="post-form">
+        <input type="number" id="post-id" min="1" max="100" placeholder="Enter Post ID (1-100)">
+        <button type="button" id="load-btn">Load Post</button>
+        <h2 id="post-title"></h2>
+        <p id="post-body"></p>
+    </form>
+
+    <main>
+        <section id="currency-widget">
+            <h2>Live Exchange Rates (to TRY)</h2>
+            
+            <select id="currency-select">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="CHF">CHF</option>
+            </select>
+            
+            <button id="rate-btn">Get Exchange Rate</button>
+            
+            <p id="rate-result" style="font-weight: bold;"></p>
+        </section>
+    </main>
+
+    <script src="week6.js"></script>
+</body>
+</html>
